@@ -60,5 +60,4 @@ GRANT PROCESS ON *.* TO 'harsh_bhatia'@'localhost';
 
 Replace `'harsh_bhatia'@'localhost'` with the appropriate username and host if needed.
 
-## Conclusion
 
