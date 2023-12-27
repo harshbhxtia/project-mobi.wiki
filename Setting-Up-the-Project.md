@@ -95,7 +95,7 @@ pip install mysqlclient
 2. Start MySQL 
 
 ```bash
-mysql.server start
+brew services start mysql
 ```
 
 3. Access the MySQL command line interface with the root user:
