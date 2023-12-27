@@ -70,7 +70,21 @@ brew install mysql
 
 Certainly! Here is the updated Step 7 with the additional MySQL setup instructions:
 
-### Step 7: Install MySQL Client and Set Up MySQL Database
+
+### 7. Create a Virtual Environment
+
+```bash
+# Create a new venv (replace "myenv" with your preferred environment name)
+python -m venv myenv
+
+# Activate the venv (on Windows)
+myenv\Scripts\activate
+
+# Activate the venv (on macOS and Linux)
+source myenv/bin/activate
+```
+
+### Step 8: Install MySQL Client and Set Up MySQL Database
 
 1. Install `mysqlclient`, a Python package that allows your Django application to interact with MySQL databases:
 
@@ -150,7 +164,7 @@ DATABASES = {
 ```
 
 
-### Step 8: Install Project Dependencies
+### Step 9: Install Project Dependencies
 
 1. Navigate to the project's root directory.
 2. Install the required packages from `requirements.txt`:
@@ -159,7 +173,7 @@ DATABASES = {
 pip install -r requirements.txt
 ```
 
-### Step 9: Configure and Run the Django Server
+### Step 10: Configure and Run the Django Server
 
 1. Set up your `settings.py` file with the correct database configuration.
 2. Run migrations to create the database schema:
