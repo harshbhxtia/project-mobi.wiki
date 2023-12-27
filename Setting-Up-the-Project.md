@@ -75,7 +75,7 @@ Certainly! Here is the updated Step 7 with the additional MySQL setup instructio
 
 ```bash
 # Create a new venv (replace "myenv" with your preferred environment name)
-python -m venv myenv
+python3 -m venv myenv
 
 # Activate the venv (on Windows)
 myenv\Scripts\activate
